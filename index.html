@@ -2,39 +2,208 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Цветовая тема">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
+            <button type="button" class="header__theme-menu-button header__theme-menu-button_type_light" aria-pressed="false">
               День
             </button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
+            <button type="button" class="header__theme-menu-button header__theme-menu-button_type_auto header__theme-menu-button_active" aria-pressed="true" disabled>
               Авто
             </button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
+            <button type="button" class="header__theme-menu-button header__theme-menu-button_type_dark" aria-pressed="false">
               Неон
             </button>
           </li>
         </ul>
       </nav>
+      <h1 class="header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Как вернуть внимание к задаче, если мысли всё время разбегаются
+      </p>
     </header>
+
+    <main class="main">
+      <section class="section section_split">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <ul class="section__list">
+          <li>
+            <article class="advice">
+              <h3 class="advice__title title-decor">Многозадачность</h3>
+              <p>
+                Во время работы над задачей легко отвлечься на сообщение, открыть
+                соседнюю вкладку и забыть, с чего всё началось. Каждый раз
+                приходится восстанавливать контекст: вспоминать, в каком месте
+                остановились, какое решение уже пробовали и что хотели сделать
+                дальше. Даже короткие переключения отнимают время. О том, как
+                устроена эта нагрузка, можно прочитать в
+                <a class="article-link" href="https://dana.org/article/multicosts-of-multitasking/">обзоре многозадачности</a>.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="advice">
+              <h3 class="advice__title title-decor">Дофамин</h3>
+              <p>
+                У длинного задания результат появится через часы, а свежий
+                пост или ответ в чате доступны прямо сейчас. Мозг замечает
+                возможность получить быструю награду, и задача начинает
+                казаться ещё тяжелее. Помогает сделать её ближайший шаг
+                конкретным и коротким. Например, открыть черновик и за десять
+                минут набросать первые три пункта.
+              </p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section section_wide">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <ul class="section__list">
+          <li>
+            <article class="advice">
+              <h3 class="advice__title title-decor">Концентрация</h3>
+              <p>
+                После нескольких часов сложной работы удерживать внимание
+                становится труднее. Это удобный момент, чтобы взяться за
+                задачу попроще или сделать паузу. Запишите, где остановились,
+                тогда после отдыха будет легче вернуться к прежней мысли.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="advice">
+              <h3 class="advice__title title-decor">Еда</h3>
+              <p>
+                Когда на фоне работы постоянно хочется есть или пить, часть
+                внимания уходит на эти ощущения. Поставьте воду рядом, а
+                обед внесите в план дня. Так решение о перерыве не придётся
+                каждый раз принимать посреди сложной задачи.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="advice">
+              <h3 class="advice__title title-decor">Гаджеты</h3>
+              <p>
+                Даже короткий сигнал от телефона заставляет проверить,
+                что происходит. На время сосредоточенной работы оставьте
+                только важные уведомления и уберите лишние вкладки.
+                Проверку почты и сообщений можно вынести в отдельную паузу.
+              </p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section section_split">
+        <h2 class="section__title">
+          Как концентрироваться лучше, чем золотая рыбка
+        </h2>
+        <div class="section__list">
+          <h3 class="advice__title title-decor">5 простых советов</h3>
+          <ul class="section__list">
+            <li>
+              <article class="advice">
+                <h4 class="advice__title advice__title_regular title-decor">Представьте небо и облака</h4>
+                <p>
+                  Сделайте паузу и представьте, что мысли проходят мимо, как
+                  облака. Когда заметите новую мысль, спокойно верните внимание
+                  к дыханию. Пары минут достаточно, чтобы попробовать.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article class="advice">
+                <h4 class="advice__title advice__title_regular title-decor">Включите музыку</h4>
+                <p>
+                  Если разговоры вокруг мешают, попробуйте тихую музыку без слов.
+                  Проверьте, получается ли с ней быстрее читать или писать.
+                  Некоторым задачам подойдёт обычная тишина.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article class="advice">
+                <h4 class="advice__title advice__title_regular title-decor">Прогуляйтесь</h4>
+                <p>
+                  Встаньте из-за стола и пройдитесь вокруг дома. На прогулке
+                  проще отложить телефон и дать глазам отдохнуть. Заранее
+                  запишите действие, с которого начнёте по возвращении.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article class="advice">
+                <h4 class="advice__title advice__title_regular title-decor">Хорошо ешьте</h4>
+                <p>
+                  Планируйте паузу на еду до того, как станет трудно думать о
+                  чём-либо ещё. Выберите привычную еду, после которой вам
+                  комфортно возвращаться за рабочий стол.
+                </p>
+              </article>
+            </li>
+            <li>
+              <article class="advice">
+                <h4 class="advice__title advice__title_regular title-decor">Читайте</h4>
+                <p>
+                  Выберите несколько страниц и спрячьте телефон до конца
+                  главы. Если внимание ушло, вернитесь к последнему абзацу,
+                  который помните. Так можно постепенно привыкнуть к более
+                  длинным отрезкам спокойной работы.
+                </p>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="gallery__title title-decor" id="gallery-title">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__item gallery__item_sunset">
+            <img src="./images/sunset.png" alt="Розовый закат над горами" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_icecream">
+            <img src="./images/ice-cream.png" alt="Мороженое с ягодами в вазочке" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_tape">
+            <img src="./images/tape.png" alt="Аудиокассета на розовом фоне" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_books">
+            <img src="./images/books.png" alt="Стопка книг на розовом столе" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_street">
+            <img src="./images/street.png" alt="Городская улица в фиолетовых тонах" loading="lazy" />
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <p class="footer__title">focus</p>
+    </footer>
   </body>
 </html>

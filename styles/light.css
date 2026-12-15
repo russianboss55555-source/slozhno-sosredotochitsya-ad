@@ -1,16 +1,43 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  color-scheme: light;
 }
 
-.theme-light .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    color-scheme: light;
+  }
+}
+
+:root.theme-light {
+  --page-color: #fff1f7;
+  --page-image: url('../images/cover-image-light.png');
+  --text-color: #353430;
+  --heading-color: #ffc2e6;
+  --accent-color: #ff8dcb;
+  --highlight-text: #353430;
+  --interface-color: #353430;
+  --shadow-color: #ff8dcb;
+  --hover-color: rgb(50 49 45 / 40%);
+}
+
+.theme-light .header__rec {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-light, .theme-dark) {
+    --page-color: #fff1f7;
+    --page-image: url('../images/cover-image-light.png');
+    --text-color: #353430;
+    --heading-color: #ffc2e6;
+    --accent-color: #ff8dcb;
+    --highlight-text: #353430;
+    --interface-color: #353430;
+    --shadow-color: #ff8dcb;
+    --hover-color: rgb(50 49 45 / 40%);
+  }
+
+  :root:not(.theme-dark) .header__rec {
+    display: none;
+  }
 }
